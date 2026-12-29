@@ -4,5 +4,12 @@
   "notes": {
     "en": "Improvements and bug fixes",
     "fa": "بهبودها و رفع اشکال"
+  },
+  "stores": {
+    "myket": {
+      "version": "1.7.16",
+      "versionCode": 31,
+      "url": "https://myket.ir/app/ir.zaferon.app"
+    }
   }
 }
