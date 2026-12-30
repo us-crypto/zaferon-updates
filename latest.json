@@ -10,6 +10,11 @@
       "version": "1.7.16",
       "versionCode": 31,
       "url": "https://myket.ir/app/ir.zaferon.app"
+    },
+    "bazaar": {
+      "version": "1.7.15",
+      "versionCode": 30,
+      "url": "https://cafebazaar.ir/app/ir.zaferon.app"
     }
   }
 }
